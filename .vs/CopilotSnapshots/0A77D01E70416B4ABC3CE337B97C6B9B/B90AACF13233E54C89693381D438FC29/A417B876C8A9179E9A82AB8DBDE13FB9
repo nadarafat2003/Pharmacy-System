@@ -1,0 +1,92 @@
+﻿using GivingChampion.Common.Extensions.Pagination;
+using Microsoft.EntityFrameworkCore;
+using PharmacySystem.Application.Interfaces;
+using PharmacySystem.Common.Extensions.Pagination;
+using PharmacySystem.Domain.Entities;
+using PharmacySystem.Infrastructure.Persistence.Context;
+
+namespace PharmacySystem.Infrastructure.Persistence.Repositories
+{
+    public class TreasuryRepository : ITreasuryRepository
+    {
+        private readonly ApplicationDbContext _context;
+
+        public TreasuryRepository(ApplicationDbContext context)
+        {
+            _context = context;
+        }
+
+        public async Task<PagedList<Treasury>> GetAllAsync(
+            PageParameters pageParameters,
+            string? search)
+        {
+            IQueryable<Treasury> query =
+                _context.Treasuries.AsNoTracking();
+
+            if (!string.IsNullOrWhiteSpace(search))
+            {
+                string normalizedSearch = search.Trim();
+
+                query = query.Where(t =>
+                    t.Name.Contains(normalizedSearch) ||
+                    t.Code.Contains(normalizedSearch));
+            }
+
+            return await query
+                .OrderBy(t => t.Name)
+                .ThenBy(t => t.Code)
+                .ToPagedListAsync(pageParameters);
+        }
+
+        public async Task<Treasury?> GetByIdAsync(Guid id)
+        {
+            return await _context.Treasuries
+                .AsNoTracking()
+                .FirstOrDefaultAsync(t => t.Id == id);
+        }
+
+        public async Task<bool> CodeExistsAsync(
+            string code,
+            Guid? excludedTreasuryId = null)
+        {
+            string normalizedCode = code.Trim();
+
+            return await _context.Treasuries
+                .AsNoTracking()
+                .AnyAsync(t =>
+                    t.Code == normalizedCode &&
+                    (!excludedTreasuryId.HasValue ||
+                     t.Id != excludedTreasuryId.Value));
+        }
+
+        public async Task CreateAsync(Treasury treasury)
+        {
+            await _context.Treasuries.AddAsync(treasury);
+            await _context.SaveChangesAsync();
+        }
+
+        public async Task UpdateAsync(Treasury treasury)
+        {
+            treasury.UpdatedAt = DateTime.UtcNow;
+
+            _context.Treasuries.Update(treasury);
+
+            await _context.SaveChangesAsync();
+        }
+
+        public async Task SoftDeleteAsync(Guid treasuryId)
+        {
+            Treasury? treasury = await _context.Treasuries
+                .FirstOrDefaultAsync(t => t.Id == treasuryId);
+
+            if (treasury is null)
+                return;
+
+            treasury.IsDeleted = true;
+            treasury.DeletedAt = DateTime.UtcNow;
+            treasury.UpdatedAt = DateTime.UtcNow;
+
+            await _context.SaveChangesAsync();
+        }
+    }
+}

@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Common/PharmacySystem.Common.csproj" Id="2dfae3a7-fd90-4697-9e9f-e48f55900497" />
+  <Project Path="PharmacySystem.API/PharmacySystem.API.csproj" />
+  <Project Path="PharmacySystem.Application/PharmacySystem.Application.csproj" />
+  <Project Path="PharmacySystem.Domain/PharmacySystem.Domain.csproj" />
+  <Project Path="PharmacySystem.Infrastructure/PharmacySystem.Infrastructure.csproj" />
+</Solution>

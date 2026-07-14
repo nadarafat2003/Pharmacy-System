@@ -1,0 +1,133 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>PharmacySystem.API</name>
+    </assembly>
+    <members>
+        <member name="T:PharmacySystem.API.Controllers.Auth.AuthController">
+            <summary>
+            Provides endpoints for user registration and authentication.
+            </summary>
+        </member>
+        <member name="M:PharmacySystem.API.Controllers.Auth.AuthController.#ctor(PharmacySystem.Application.Interfaces.IService.IAuthService)">
+            <summary>
+            Initializes a new instance of the <see cref="T:PharmacySystem.API.Controllers.Auth.AuthController"/> class.
+            </summary>
+            <param name="authService">The authentication application service.</param>
+        </member>
+        <member name="M:PharmacySystem.API.Controllers.Auth.AuthController.Register(PharmacySystem.Application.DTOs.Auth.RegisterRequest,System.Threading.CancellationToken)">
+            <summary>
+            Registers a new pharmacy-system user.
+            </summary>
+            <remarks>
+            Creates a user account after validating that the email address and
+            username are unique, then returns a JWT access token.
+            </remarks>
+            <param name="request">The registration details.</param>
+            <param name="cancellationToken">Cancels the asynchronous operation.</param>
+            <returns>The access token and authenticated user information.</returns>
+        </member>
+        <member name="M:PharmacySystem.API.Controllers.Auth.AuthController.Login(PharmacySystem.Application.DTOs.Auth.LoginRequest,System.Threading.CancellationToken)">
+            <summary>
+            Authenticates an existing user.
+            </summary>
+            <remarks>
+            Validates the supplied email address and password and returns a JWT
+            access token when the credentials are valid.
+            </remarks>
+            <param name="request">The login credentials.</param>
+            <param name="cancellationToken">Cancels the asynchronous operation.</param>
+            <returns>The access token and authenticated user information.</returns>
+        </member>
+        <member name="T:PharmacySystem.API.Controllers.Treasuries.TreasuriesController">
+            <summary>
+            Provides secured endpoints for managing pharmacy treasuries.
+            </summary>
+        </member>
+        <member name="M:PharmacySystem.API.Controllers.Treasuries.TreasuriesController.#ctor(PharmacySystem.Application.Interfaces.IService.ITreasuryService)">
+            <summary>
+            Initializes a new instance of the
+            <see cref="T:PharmacySystem.API.Controllers.Treasuries.TreasuriesController"/> class.
+            </summary>
+            <param name="treasuryService">
+            The treasury application service.
+            </param>
+        </member>
+        <member name="M:PharmacySystem.API.Controllers.Treasuries.TreasuriesController.GetAll(PharmacySystem.Common.Extensions.Pagination.PageParameters,System.String,System.Threading.CancellationToken)">
+            <summary>
+            Retrieves a filtered page of treasuries.
+            </summary>
+            <param name="pageParameters">
+            The requested page number and page size.
+            </param>
+            <param name="search">
+            An optional treasury name or code.
+            </param>
+            <param name="cancellationToken">
+            Cancels the asynchronous operation.
+            </param>
+            <returns>
+            A page of matching treasuries and paging metadata.
+            </returns>
+        </member>
+        <member name="M:PharmacySystem.API.Controllers.Treasuries.TreasuriesController.GetById(System.Guid,System.Threading.CancellationToken)">
+            <summary>
+            Retrieves a treasury by its unique identifier.
+            </summary>
+            <param name="id">The treasury identifier.</param>
+            <param name="cancellationToken">
+            Cancels the asynchronous operation.
+            </param>
+            <returns>The requested treasury.</returns>
+        </member>
+        <member name="M:PharmacySystem.API.Controllers.Treasuries.TreasuriesController.Create(PharmacySystem.Application.DTOs.Treasuries.TreasuryCreateDto,System.Threading.CancellationToken)">
+            <summary>
+            Creates a new treasury.
+            </summary>
+            <param name="request">
+            The treasury creation values.
+            </param>
+            <param name="cancellationToken">
+            Cancels the asynchronous operation.
+            </param>
+            <returns>The newly created treasury.</returns>
+        </member>
+        <member name="M:PharmacySystem.API.Controllers.Treasuries.TreasuriesController.Update(System.Guid,PharmacySystem.Application.DTOs.Treasuries.TreasuryUpdateDto,System.Threading.CancellationToken)">
+            <summary>
+            Updates an existing treasury.
+            </summary>
+            <param name="id">The treasury identifier.</param>
+            <param name="request">
+            The updated treasury values.
+            </param>
+            <param name="cancellationToken">
+            Cancels the asynchronous operation.
+            </param>
+            <returns>The updated treasury.</returns>
+        </member>
+        <member name="M:PharmacySystem.API.Controllers.Treasuries.TreasuriesController.Delete(System.Guid,System.Threading.CancellationToken)">
+            <summary>
+            Soft-deletes an existing treasury.
+            </summary>
+            <param name="id">The treasury identifier.</param>
+            <param name="cancellationToken">
+            Cancels the asynchronous operation.
+            </param>
+            <returns>
+            An empty response when deletion succeeds.
+            </returns>
+        </member>
+        <member name="T:PharmacySystem.API.Extensions.SwaggerExtensions">
+            <summary>
+            Provides Swagger and OpenAPI registration extensions for the API.
+            </summary>
+        </member>
+        <member name="M:PharmacySystem.API.Extensions.SwaggerExtensions.AddSwaggerWithJwt(Microsoft.Extensions.DependencyInjection.IServiceCollection)">
+            <summary>
+            Registers OpenAPI documentation, XML comments, and JWT bearer security.
+            </summary>
+            <param name="services">The application service collection.</param>
+            <returns>The same service collection for fluent configuration.</returns>
+        </member>
+    </members>
+</doc>

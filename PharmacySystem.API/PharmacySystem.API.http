@@ -1,0 +1,58 @@
+@PharmacySystem.API_HostAddress = https://localhost:7151
+@token = {{login.response.body.accessToken}}
+
+### Login as Admin
+# @name login
+POST {{PharmacySystem.API_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@pharmacy.com",
+  "password": "P@ssw0rd"
+}
+
+### Register Cashier
+POST {{PharmacySystem.API_HostAddress}}/api/auth/register
+Content-Type: application/json
+
+{
+  "fullName": "Cashier User",
+  "userName": "cashier1",
+  "email": "cashier1@pharmacy.com",
+  "password": "P@ssw0rd123"
+}
+
+### Get Treasuries (Authenticated)
+GET {{PharmacySystem.API_HostAddress}}/api/treasuries?pageNumber=1&pageSize=10&search=
+Authorization: Bearer {{token}}
+
+### Create Treasury (Admin only)
+POST {{PharmacySystem.API_HostAddress}}/api/treasuries
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "name": "Main Treasury",
+  "code": "MAIN-001",
+  "balance": 1000
+}
+
+### Get Treasury by Id (Admin only)
+GET {{PharmacySystem.API_HostAddress}}/api/treasuries/{{treasuryId}}
+Authorization: Bearer {{token}}
+
+### Update Treasury (Admin only)
+PUT {{PharmacySystem.API_HostAddress}}/api/treasuries/{{treasuryId}}
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "name": "Main Treasury Updated",
+  "code": "MAIN-001",
+  "balance": 1500,
+  "isActive": true
+}
+
+### Delete Treasury (Admin only)
+DELETE {{PharmacySystem.API_HostAddress}}/api/treasuries/{{treasuryId}}
+Authorization: Bearer {{token}}

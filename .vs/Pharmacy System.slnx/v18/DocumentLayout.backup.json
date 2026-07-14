@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nadar\\source\\repos\\Pharmacy System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3770DDCE-2006-AB94-8C93-1DED49B87FEC}|PharmacySystem.Application\\PharmacySystem.Application.csproj|c:\\users\\nadar\\source\\repos\\pharmacy system\\pharmacysystem.application\\mappings\\treasurymappings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3770DDCE-2006-AB94-8C93-1DED49B87FEC}|PharmacySystem.Application\\PharmacySystem.Application.csproj|solutionrelative:pharmacysystem.application\\mappings\\treasurymappings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3770DDCE-2006-AB94-8C93-1DED49B87FEC}|PharmacySystem.Application\\PharmacySystem.Application.csproj|c:\\users\\nadar\\source\\repos\\pharmacy system\\pharmacysystem.application\\interfaces\\irepository\\itreasuryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3770DDCE-2006-AB94-8C93-1DED49B87FEC}|PharmacySystem.Application\\PharmacySystem.Application.csproj|solutionrelative:pharmacysystem.application\\interfaces\\irepository\\itreasuryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3770DDCE-2006-AB94-8C93-1DED49B87FEC}|PharmacySystem.Application\\PharmacySystem.Application.csproj|c:\\users\\nadar\\source\\repos\\pharmacy system\\pharmacysystem.application\\exceptions\\appexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3770DDCE-2006-AB94-8C93-1DED49B87FEC}|PharmacySystem.Application\\PharmacySystem.Application.csproj|solutionrelative:pharmacysystem.application\\exceptions\\appexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3770DDCE-2006-AB94-8C93-1DED49B87FEC}|PharmacySystem.Application\\PharmacySystem.Application.csproj|c:\\users\\nadar\\source\\repos\\pharmacy system\\pharmacysystem.application\\exceptions\\badrequestexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3770DDCE-2006-AB94-8C93-1DED49B87FEC}|PharmacySystem.Application\\PharmacySystem.Application.csproj|solutionrelative:pharmacysystem.application\\exceptions\\badrequestexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3770DDCE-2006-AB94-8C93-1DED49B87FEC}|PharmacySystem.Application\\PharmacySystem.Application.csproj|c:\\users\\nadar\\source\\repos\\pharmacy system\\pharmacysystem.application\\dtos\\treasuries\\treasurycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3770DDCE-2006-AB94-8C93-1DED49B87FEC}|PharmacySystem.Application\\PharmacySystem.Application.csproj|solutionrelative:pharmacysystem.application\\dtos\\treasuries\\treasurycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3770DDCE-2006-AB94-8C93-1DED49B87FEC}|PharmacySystem.Application\\PharmacySystem.Application.csproj|c:\\users\\nadar\\source\\repos\\pharmacy system\\pharmacysystem.application\\dtos\\common\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3770DDCE-2006-AB94-8C93-1DED49B87FEC}|PharmacySystem.Application\\PharmacySystem.Application.csproj|solutionrelative:pharmacysystem.application\\dtos\\common\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3770DDCE-2006-AB94-8C93-1DED49B87FEC}|PharmacySystem.Application\\PharmacySystem.Application.csproj|c:\\users\\nadar\\source\\repos\\pharmacy system\\pharmacysystem.application\\dtos\\auth\\authdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3770DDCE-2006-AB94-8C93-1DED49B87FEC}|PharmacySystem.Application\\PharmacySystem.Application.csproj|solutionrelative:pharmacysystem.application\\dtos\\auth\\authdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3770DDCE-2006-AB94-8C93-1DED49B87FEC}|PharmacySystem.Application\\PharmacySystem.Application.csproj|c:\\users\\nadar\\source\\repos\\pharmacy system\\pharmacysystem.application\\authentication\\options\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3770DDCE-2006-AB94-8C93-1DED49B87FEC}|PharmacySystem.Application\\PharmacySystem.Application.csproj|solutionrelative:pharmacysystem.application\\authentication\\options\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1494151-A519-8104-5202-1AA56DFBC05D}|PharmacySystem.API\\PharmacySystem.API.csproj|c:\\users\\nadar\\source\\repos\\pharmacy system\\pharmacysystem.api\\handlers\\globalexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1494151-A519-8104-5202-1AA56DFBC05D}|PharmacySystem.API\\PharmacySystem.API.csproj|solutionrelative:pharmacysystem.api\\handlers\\globalexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1494151-A519-8104-5202-1AA56DFBC05D}|PharmacySystem.API\\PharmacySystem.API.csproj|c:\\users\\nadar\\source\\repos\\pharmacy system\\pharmacysystem.api\\extensions\\swaggerextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1494151-A519-8104-5202-1AA56DFBC05D}|PharmacySystem.API\\PharmacySystem.API.csproj|solutionrelative:pharmacysystem.api\\extensions\\swaggerextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1494151-A519-8104-5202-1AA56DFBC05D}|PharmacySystem.API\\PharmacySystem.API.csproj|c:\\users\\nadar\\source\\repos\\pharmacy system\\pharmacysystem.api\\controllers\\treasuries\\treasuriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1494151-A519-8104-5202-1AA56DFBC05D}|PharmacySystem.API\\PharmacySystem.API.csproj|solutionrelative:pharmacysystem.api\\controllers\\treasuries\\treasuriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1494151-A519-8104-5202-1AA56DFBC05D}|PharmacySystem.API\\PharmacySystem.API.csproj|c:\\users\\nadar\\source\\repos\\pharmacy system\\pharmacysystem.api\\controllers\\auth\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1494151-A519-8104-5202-1AA56DFBC05D}|PharmacySystem.API\\PharmacySystem.API.csproj|solutionrelative:pharmacysystem.api\\controllers\\auth\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCE874AD-A6CB-4144-2957-4734EE1CADC2}|PharmacySystem.Infrastructure\\PharmacySystem.Infrastructure.csproj|c:\\users\\nadar\\source\\repos\\pharmacy system\\pharmacysystem.infrastructure\\persistence\\configrations\\treasuryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCE874AD-A6CB-4144-2957-4734EE1CADC2}|PharmacySystem.Infrastructure\\PharmacySystem.Infrastructure.csproj|solutionrelative:pharmacysystem.infrastructure\\persistence\\configrations\\treasuryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 245,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TreasuryMappings.cs",
+              "DocumentMoniker": "C:\\Users\\nadar\\source\\repos\\Pharmacy System\\PharmacySystem.Application\\Mappings\\TreasuryMappings.cs",
+              "RelativeDocumentMoniker": "PharmacySystem.Application\\Mappings\\TreasuryMappings.cs",
+              "ToolTip": "C:\\Users\\nadar\\source\\repos\\Pharmacy System\\PharmacySystem.Application\\Mappings\\TreasuryMappings.cs",
+              "RelativeToolTip": "PharmacySystem.Application\\Mappings\\TreasuryMappings.cs",
+              "ViewState": "AgIAAAkAAACgmJmZmZktwBcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T22:16:17.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ITreasuryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\nadar\\source\\repos\\Pharmacy System\\PharmacySystem.Application\\Interfaces\\IRepository\\ITreasuryRepository.cs",
+              "RelativeDocumentMoniker": "PharmacySystem.Application\\Interfaces\\IRepository\\ITreasuryRepository.cs",
+              "ToolTip": "C:\\Users\\nadar\\source\\repos\\Pharmacy System\\PharmacySystem.Application\\Interfaces\\IRepository\\ITreasuryRepository.cs",
+              "RelativeToolTip": "PharmacySystem.Application\\Interfaces\\IRepository\\ITreasuryRepository.cs",
+              "ViewState": "AgIAAAYAAAAA/////z8twBAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T22:15:24.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppException.cs",
+              "DocumentMoniker": "C:\\Users\\nadar\\source\\repos\\Pharmacy System\\PharmacySystem.Application\\Exceptions\\AppException.cs",
+              "RelativeDocumentMoniker": "PharmacySystem.Application\\Exceptions\\AppException.cs",
+              "ToolTip": "C:\\Users\\nadar\\source\\repos\\Pharmacy System\\PharmacySystem.Application\\Exceptions\\AppException.cs",
+              "RelativeToolTip": "PharmacySystem.Application\\Exceptions\\AppException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T22:15:08.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BadRequestException.cs",
+              "DocumentMoniker": "C:\\Users\\nadar\\source\\repos\\Pharmacy System\\PharmacySystem.Application\\Exceptions\\BadRequestException.cs",
+              "RelativeDocumentMoniker": "PharmacySystem.Application\\Exceptions\\BadRequestException.cs",
+              "ToolTip": "C:\\Users\\nadar\\source\\repos\\Pharmacy System\\PharmacySystem.Application\\Exceptions\\BadRequestException.cs",
+              "RelativeToolTip": "PharmacySystem.Application\\Exceptions\\BadRequestException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T22:15:06.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TreasuryCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\nadar\\source\\repos\\Pharmacy System\\PharmacySystem.Application\\DTOs\\Treasuries\\TreasuryCreateDto.cs",
+              "RelativeDocumentMoniker": "PharmacySystem.Application\\DTOs\\Treasuries\\TreasuryCreateDto.cs",
+              "ToolTip": "C:\\Users\\nadar\\source\\repos\\Pharmacy System\\PharmacySystem.Application\\DTOs\\Treasuries\\TreasuryCreateDto.cs",
+              "RelativeToolTip": "PharmacySystem.Application\\DTOs\\Treasuries\\TreasuryCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T22:15:00.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PagedResult.cs",
+              "DocumentMoniker": "C:\\Users\\nadar\\source\\repos\\Pharmacy System\\PharmacySystem.Application\\DTOs\\Common\\PagedResult.cs",
+              "RelativeDocumentMoniker": "PharmacySystem.Application\\DTOs\\Common\\PagedResult.cs",
+              "ToolTip": "C:\\Users\\nadar\\source\\repos\\Pharmacy System\\PharmacySystem.Application\\DTOs\\Common\\PagedResult.cs",
+              "RelativeToolTip": "PharmacySystem.Application\\DTOs\\Common\\PagedResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T22:14:56.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthDto.cs",
+              "DocumentMoniker": "C:\\Users\\nadar\\source\\repos\\Pharmacy System\\PharmacySystem.Application\\DTOs\\Auth\\AuthDto.cs",
+              "RelativeDocumentMoniker": "PharmacySystem.Application\\DTOs\\Auth\\AuthDto.cs",
+              "ToolTip": "C:\\Users\\nadar\\source\\repos\\Pharmacy System\\PharmacySystem.Application\\DTOs\\Auth\\AuthDto.cs",
+              "RelativeToolTip": "PharmacySystem.Application\\DTOs\\Auth\\AuthDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T22:14:53.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TreasuriesController.cs",
+              "DocumentMoniker": "C:\\Users\\nadar\\source\\repos\\Pharmacy System\\PharmacySystem.API\\Controllers\\Treasuries\\TreasuriesController.cs",
+              "RelativeDocumentMoniker": "PharmacySystem.API\\Controllers\\Treasuries\\TreasuriesController.cs",
+              "ToolTip": "C:\\Users\\nadar\\source\\repos\\Pharmacy System\\PharmacySystem.API\\Controllers\\Treasuries\\TreasuriesController.cs",
+              "RelativeToolTip": "PharmacySystem.API\\Controllers\\Treasuries\\TreasuriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T22:14:16.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\nadar\\source\\repos\\Pharmacy System\\PharmacySystem.API\\Controllers\\Auth\\AuthController.cs",
+              "RelativeDocumentMoniker": "PharmacySystem.API\\Controllers\\Auth\\AuthController.cs",
+              "ToolTip": "C:\\Users\\nadar\\source\\repos\\Pharmacy System\\PharmacySystem.API\\Controllers\\Auth\\AuthController.cs",
+              "RelativeToolTip": "PharmacySystem.API\\Controllers\\Auth\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T22:13:54.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "JwtOptions.cs",
+              "DocumentMoniker": "C:\\Users\\nadar\\source\\repos\\Pharmacy System\\PharmacySystem.Application\\Authentication\\Options\\JwtOptions.cs",
+              "RelativeDocumentMoniker": "PharmacySystem.Application\\Authentication\\Options\\JwtOptions.cs",
+              "ToolTip": "C:\\Users\\nadar\\source\\repos\\Pharmacy System\\PharmacySystem.Application\\Authentication\\Options\\JwtOptions.cs",
+              "RelativeToolTip": "PharmacySystem.Application\\Authentication\\Options\\JwtOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T22:13:43.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SwaggerExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\nadar\\source\\repos\\Pharmacy System\\PharmacySystem.API\\Extensions\\SwaggerExtensions.cs",
+              "RelativeDocumentMoniker": "PharmacySystem.API\\Extensions\\SwaggerExtensions.cs",
+              "ToolTip": "C:\\Users\\nadar\\source\\repos\\Pharmacy System\\PharmacySystem.API\\Extensions\\SwaggerExtensions.cs",
+              "RelativeToolTip": "PharmacySystem.API\\Extensions\\SwaggerExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T22:01:08.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GlobalExceptionHandler.cs",
+              "DocumentMoniker": "C:\\Users\\nadar\\source\\repos\\Pharmacy System\\PharmacySystem.API\\Handlers\\GlobalExceptionHandler.cs",
+              "RelativeDocumentMoniker": "PharmacySystem.API\\Handlers\\GlobalExceptionHandler.cs",
+              "ToolTip": "C:\\Users\\nadar\\source\\repos\\Pharmacy System\\PharmacySystem.API\\Handlers\\GlobalExceptionHandler.cs",
+              "RelativeToolTip": "PharmacySystem.API\\Handlers\\GlobalExceptionHandler.cs",
+              "ViewState": "AgIAAD0AAABA/v///38wwEIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T21:59:35.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TreasuryConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\nadar\\source\\repos\\Pharmacy System\\PharmacySystem.Infrastructure\\Persistence\\Configrations\\TreasuryConfiguration.cs",
+              "RelativeDocumentMoniker": "PharmacySystem.Infrastructure\\Persistence\\Configrations\\TreasuryConfiguration.cs",
+              "ToolTip": "C:\\Users\\nadar\\source\\repos\\Pharmacy System\\PharmacySystem.Infrastructure\\Persistence\\Configrations\\TreasuryConfiguration.cs",
+              "RelativeToolTip": "PharmacySystem.Infrastructure\\Persistence\\Configrations\\TreasuryConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T22:12:18.366Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

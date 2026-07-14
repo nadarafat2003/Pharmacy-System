@@ -1,0 +1,89 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>PharmacySystem.Common</name>
+    </assembly>
+    <members>
+        <member name="T:PharmacySystem.Common.Extensions.Pagination.PagedList`1">
+            <summary>
+            Represents a materialized page of query results and its metadata.
+            </summary>
+            <typeparam name="T">The item type.</typeparam>
+        </member>
+        <member name="M:PharmacySystem.Common.Extensions.Pagination.PagedList`1.#ctor(System.Collections.Generic.IReadOnlyList{`0},System.Int32,System.Int32,System.Int32)">
+            <summary>Initializes a materialized result page.</summary>
+            <param name="items">The current page items.</param>
+            <param name="pageNumber">The one-based page number.</param>
+            <param name="pageSize">The requested page size.</param>
+            <param name="totalCount">The total matching item count.</param>
+        </member>
+        <member name="P:PharmacySystem.Common.Extensions.Pagination.PagedList`1.Items">
+            <summary>Gets the items in the current page.</summary>
+        </member>
+        <member name="P:PharmacySystem.Common.Extensions.Pagination.PagedList`1.PageNumber">
+            <summary>Gets the one-based current page number.</summary>
+        </member>
+        <member name="P:PharmacySystem.Common.Extensions.Pagination.PagedList`1.PageSize">
+            <summary>Gets the requested page size.</summary>
+        </member>
+        <member name="P:PharmacySystem.Common.Extensions.Pagination.PagedList`1.TotalCount">
+            <summary>Gets the total number of matching items.</summary>
+        </member>
+        <member name="P:PharmacySystem.Common.Extensions.Pagination.PagedList`1.TotalPages">
+            <summary>Gets the total number of available pages.</summary>
+        </member>
+        <member name="P:PharmacySystem.Common.Extensions.Pagination.PagedList`1.HasPreviousPage">
+            <summary>Gets whether a previous page is available.</summary>
+        </member>
+        <member name="P:PharmacySystem.Common.Extensions.Pagination.PagedList`1.HasNextPage">
+            <summary>Gets whether a subsequent page is available.</summary>
+        </member>
+        <member name="M:PharmacySystem.Common.Extensions.Pagination.PagedList`1.CreateAsync(System.Linq.IQueryable{`0},System.Int32,System.Int32,System.Threading.CancellationToken)">
+            <summary>Materializes a query into a page.</summary>
+            <param name="query">The query to count and page.</param>
+            <param name="pageNumber">The one-based page number.</param>
+            <param name="pageSize">The number of items per page.</param>
+            <param name="cancellationToken">Cancels database operations.</param>
+            <returns>The materialized page and metadata.</returns>
+        </member>
+        <member name="T:PharmacySystem.Common.Extensions.Pagination.PageParameters">
+            <summary>
+            Defines validated pagination values accepted by list endpoints.
+            </summary>
+        </member>
+        <member name="F:PharmacySystem.Common.Extensions.Pagination.PageParameters.MaxPageSize">
+            <summary>The largest page size accepted by the API.</summary>
+        </member>
+        <member name="P:PharmacySystem.Common.Extensions.Pagination.PageParameters.PageNumber">
+            <summary>Gets the one-based page number. The default is 1.</summary>
+        </member>
+        <member name="P:PharmacySystem.Common.Extensions.Pagination.PageParameters.PageSize">
+            <summary>
+            Gets the requested page size, capped at <see cref="F:PharmacySystem.Common.Extensions.Pagination.PageParameters.MaxPageSize"/>.
+            The default is 20.
+            </summary>
+        </member>
+        <member name="T:PharmacySystem.Common.Extensions.SoftDelete.ModelBuilderExtensions">
+            <summary>
+            Provides Entity Framework model-building helpers.
+            </summary>
+        </member>
+        <member name="M:PharmacySystem.Common.Extensions.SoftDelete.ModelBuilderExtensions.ApplySoftDeleteQueryFilter(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <summary>
+            Adds a global query filter that excludes soft-deleted entities.
+            </summary>
+            <param name="modelBuilder">The Entity Framework model builder.</param>
+        </member>
+        <member name="T:PharmacySystem.Common.Extensions.SoftDelete.ISoftDeletable">
+            <summary>
+            Defines the state required for an entity to support soft deletion.
+            </summary>
+        </member>
+        <member name="P:PharmacySystem.Common.Extensions.SoftDelete.ISoftDeletable.IsDeleted">
+            <summary>Gets or sets whether the entity has been deleted.</summary>
+        </member>
+        <member name="P:PharmacySystem.Common.Extensions.SoftDelete.ISoftDeletable.DeletedAt">
+            <summary>Gets or sets the UTC deletion timestamp.</summary>
+        </member>
+    </members>
+</doc>

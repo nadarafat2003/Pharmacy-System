@@ -1,0 +1,44 @@
+﻿using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.DependencyInjection;
+using PharmacySystem.Infrastructure.Persistence.Context;
+using PharmacySystem.Infrastructure.Persistence.Seeding;
+using PharmacySystem.Application.Options;
+using PharmacySystem.Application.Interfaces;
+using PharmacySystem.Infrastructure.Services;
+using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.DependencyInjection;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.IdentityModel.Tokens;
+using System.Text;
+
+namespace PharmacySystem.Infrastructure;
+
+public static class DependencyInjection
+{
+    public static IServiceCollection AddInfrastructure(
+        this IServiceCollection services,
+        IConfiguration configuration)
+    {
+        var connectionString =
+            configuration.GetConnectionString("DefaultConnection")
+            ?? throw new InvalidOperationException(
+                "Connection string 'DefaultConnection' was not found.");
+
+        services.AddDbContext<ApplicationDbContext>(options =>
+            options.UseSqlServer(connectionString));
+
+
+
+        services.AddScoped<Seeder>();
+
+        // Jwt options
+        services.Configure<JwtOptions>(configuration.GetSection("Jwt"));
+
+        // Application services
+        services.AddScoped<ITokenService, TokenService>();
+        services.AddScoped<IAuthService, AuthService>();
+        services.AddScoped<ITreasuryService, TreasuryService>();
+        return services;
+    }
+}

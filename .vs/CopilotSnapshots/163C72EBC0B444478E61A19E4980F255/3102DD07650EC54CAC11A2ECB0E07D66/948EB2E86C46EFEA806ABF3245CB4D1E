@@ -1,0 +1,132 @@
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+using PharmacySystem.Application.DTOs.Common;
+using PharmacySystem.Application.DTOs.Treasuries;
+using PharmacySystem.Application.Interfaces.IService;
+using PharmacySystem.Common.Extensions.Pagination;
+using PharmacySystem.Common.Results;
+
+namespace PharmacySystem.API.Controllers.Treasuries;
+
+[ApiController]
+[Route("api/treasuries")]
+[Authorize]
+[Produces("application/json")]
+public sealed class TreasuriesController : ControllerBase
+{
+    private readonly ITreasuryService _service;
+
+    public TreasuriesController(
+        ITreasuryService treasuryService)
+    {
+        _service = treasuryService;
+    }
+
+    [HttpGet]
+    [ProducesResponseType(
+        typeof(PagedResult<TreasuryDto>),
+        StatusCodes.Status200OK)]
+    public async Task<ActionResult<PagedResult<TreasuryDto>>> GetAll(
+        [FromQuery] PageParameters pageParameters,
+        [FromQuery] string? search = null)
+    {
+        PagedResult<TreasuryDto> result =
+            await _service.GetAllAsync(
+                pageParameters,
+                search);
+
+        return Ok(result);
+    }
+
+    [HttpGet("{id:guid}")]
+    [Authorize(Roles = "Admin")]
+    [ProducesResponseType(
+        typeof(TreasuryDto),
+        StatusCodes.Status200OK)]
+    [ProducesResponseType(
+        typeof(ProblemDetails),
+        StatusCodes.Status404NotFound)]
+    public async Task<ActionResult<TreasuryDto>> GetById(
+        Guid id)
+    {
+        Result<TreasuryDto> result =
+            await _service.GetByIdAsync(id);
+
+        return result.Succeeded
+            ? Ok(result.Value)
+            : NotFound(result.Error);
+    }
+
+    [HttpPost]
+    [Authorize(Roles = "Admin")]
+    [ProducesResponseType(
+        typeof(TreasuryDto),
+        StatusCodes.Status201Created)]
+    [ProducesResponseType(
+        typeof(ProblemDetails),
+        StatusCodes.Status409Conflict)]
+    public async Task<ActionResult<TreasuryDto>> Create(
+        [FromBody] TreasuryCreateDto request)
+    {
+        Result<TreasuryDto> result =
+            await _service.CreateAsync(request);
+
+        if (result.Failed)
+        {
+            return Conflict(result.Error);
+        }
+
+        TreasuryDto treasury = result.Value!;
+
+        return CreatedAtAction(
+            nameof(GetById),
+            new { id = treasury.Id },
+            treasury);
+    }
+
+    [HttpPut("{id:guid}")]
+    [Authorize(Roles = "Admin")]
+    [ProducesResponseType(
+        typeof(TreasuryDto),
+        StatusCodes.Status200OK)]
+    [ProducesResponseType(
+        typeof(ProblemDetails),
+        StatusCodes.Status404NotFound)]
+    [ProducesResponseType(
+        typeof(ProblemDetails),
+        StatusCodes.Status409Conflict)]
+    public async Task<ActionResult<TreasuryDto>> Update(
+        Guid id,
+        [FromBody] TreasuryUpdateDto request)
+    {
+        Result<TreasuryDto> result =
+            await _service.UpdateAsync(
+                id,
+                request);
+
+        if (result.Succeeded)
+        {
+            return Ok(result.Value);
+        }
+
+        return result.ErrorCode == "treasury.not_found"
+            ? NotFound(result.Error)
+            : Conflict(result.Error);
+    }
+
+    [HttpDelete("{id:guid}")]
+    [Authorize(Roles = "Admin")]
+    [ProducesResponseType(StatusCodes.Status204NoContent)]
+    [ProducesResponseType(
+        typeof(ProblemDetails),
+        StatusCodes.Status404NotFound)]
+    public async Task<IActionResult> Delete(Guid id)
+    {
+        Result result =
+            await _service.DeleteAsync(id);
+
+        return result.Succeeded
+            ? NoContent()
+            : NotFound(result.Error);
+    }
+}

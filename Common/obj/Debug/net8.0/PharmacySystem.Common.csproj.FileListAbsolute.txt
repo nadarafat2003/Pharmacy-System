@@ -1,0 +1,14 @@
+C:\Users\nadar\source\repos\Pharmacy System\Common\bin\Debug\net8.0\PharmacySystem.Common.deps.json
+C:\Users\nadar\source\repos\Pharmacy System\Common\bin\Debug\net8.0\PharmacySystem.Common.dll
+C:\Users\nadar\source\repos\Pharmacy System\Common\bin\Debug\net8.0\PharmacySystem.Common.pdb
+C:\Users\nadar\source\repos\Pharmacy System\Common\bin\Debug\net8.0\PharmacySystem.Common.xml
+C:\Users\nadar\source\repos\Pharmacy System\Common\obj\Debug\net8.0\PharmacySystem.Common.csproj.AssemblyReference.cache
+C:\Users\nadar\source\repos\Pharmacy System\Common\obj\Debug\net8.0\PharmacySystem.Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nadar\source\repos\Pharmacy System\Common\obj\Debug\net8.0\PharmacySystem.Common.AssemblyInfoInputs.cache
+C:\Users\nadar\source\repos\Pharmacy System\Common\obj\Debug\net8.0\PharmacySystem.Common.AssemblyInfo.cs
+C:\Users\nadar\source\repos\Pharmacy System\Common\obj\Debug\net8.0\PharmacySystem.Common.csproj.CoreCompileInputs.cache
+C:\Users\nadar\source\repos\Pharmacy System\Common\obj\Debug\net8.0\PharmacySystem.Common.dll
+C:\Users\nadar\source\repos\Pharmacy System\Common\obj\Debug\net8.0\refint\PharmacySystem.Common.dll
+C:\Users\nadar\source\repos\Pharmacy System\Common\obj\Debug\net8.0\PharmacySystem.Common.xml
+C:\Users\nadar\source\repos\Pharmacy System\Common\obj\Debug\net8.0\PharmacySystem.Common.pdb
+C:\Users\nadar\source\repos\Pharmacy System\Common\obj\Debug\net8.0\ref\PharmacySystem.Common.dll
